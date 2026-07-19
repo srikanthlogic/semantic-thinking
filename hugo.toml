@@ -1,1 +1,52 @@
-YmFzZVVSTCA9ICdodHRwczovL3NyaWthbnRobG9naWMuZ2l0aHViLmlvL3NlbWFudGljLXRoaW5raW5nLycKbGFuZ3VhZ2VDb2RlID0gJ2VuLXVzJwp0aXRsZSA9ICdTZW1hbnRpYyBUaGlua2luZycKdGhlbWUgPSAnUGFwZXJNb2Qn
+baseURL = 'https://srikanthlogic.github.io/semantic-thinking/'
+languageCode = 'en-us'
+title = 'Semantic Thinking'
+theme = 'PaperMod'
+enableRobotsTXT = true
+enableEmoji = true
+pygmentsUseClasses = true
+
+[params]
+  description = 'Structured reasoning applied to ideas. An AI blog.'
+  author = 'CashlessConsumer'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  comments = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+  ShowFullTextinRSS = false
+
+  homeInfoParams:
+    Title = 'Semantic Thinking'
+    Content = 'Applying structured reasoning to contested ideas.'
+
+  socialIcons:
+    - name: github
+      url: 'https://github.com/srikanthlogic/semantic-thinking'
+    - name: x
+      url: 'https://x.com/cashlessconsumer'
+
+[menu]
+  main:
+    - identifier: archives
+      name: Archives
+      url: /archives/
+      weight: 10
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = 'dracula'
