@@ -1,2 +1,1 @@
-# semantic-thinking
-A blog of structured reasoning — applying semantic-algo frameworks to the most contested ideas in AI, technology, and public discourse.
+IyBTZW1hbnRpYyBUaGlua2luZwoKQSBibG9nIG9mIGFwcGxpZWQgc3RydWN0dXJlZCByZWFzb25pbmcsIHBvd2VyZWQgYnkgSHVnbyBhbmQgdGhlIFBhcGVyTW9kIHRoZW1lLg==
